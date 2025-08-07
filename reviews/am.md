@@ -1,4 +1,4 @@
-# Translations Review by LLM (✨ experimental)
+ # Translations Review by LLM (✨ experimental)
 
 The review quality depends on the LLM and the language. Currently, a fast LLM without rate limits is used. If you are interested in better quality for a specific language, please file an issue to ask for it to be re-run with a stronger model.
 
